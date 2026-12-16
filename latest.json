@@ -1,0 +1,11 @@
+{
+  "build": 183,
+  "bundleChecksum": "bd467b4fc02f2b85cdbb1b2049e5331e085be95400d57551d59202f011931dad",
+  "nativeFingerprint": "c747d546",
+  "bundleUrl": "https://raw.githubusercontent.com/ShieldsBW/CozyCafe-releases/main/bundle-183.zip",
+  "apkUrl": "https://raw.githubusercontent.com/ShieldsBW/CozyCafe-releases/main/cozy-cafe-183.apk",
+  "commit": "bde8e7dcd066f4afa36795c5708e81d9e0f70dd1",
+  "message": "Add project reports: stack, systems, asset pipeline, timeline, challenges\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>",
+  "pushedAt": "2026-12-16T21:58:02Z",
+  "publishedAt": "2026-12-16T22:01:25.661Z"
+}
